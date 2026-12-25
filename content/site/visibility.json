@@ -8,7 +8,7 @@
     "support": false
   },
   "home": {
-    "ticker": true,
+    "ticker": false,
     "latest": true,
     "gallery": false,
     "redraws": false,
